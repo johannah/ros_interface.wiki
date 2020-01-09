@@ -2,7 +2,7 @@
 
 ## Sim2Real 
 
-## Use Jaco
+## Papers which use a Jaco arm
 
 [Graph networks as learnable physics engines for inference and control](https://arxiv.org/abs/1806.01242)
 
