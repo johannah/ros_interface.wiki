@@ -2,7 +2,7 @@
 Passes control commands from dm_control to the machine running ros for the jaco arm. Will also contain control safety checks for the arm.     
 
 [jaco_docker](https://github.com/johannah/jaco_docker)  
-Docker for setting up ros for the Jaco arm. We expect capillano to be the machine primarily dedicated to running ros and interpreting ros_interface commands:    
+Docker for setting up ros for the Jaco arm. We expect capilano to be the machine primarily dedicated to running ros and interpreting ros_interface commands:    
 
 [jaco_rl](https://github.com/johannah/jaco_rl)   
 Example of rl algorithms for the jaco arm. Right now only implemented for mujoco arm, but goal is to have seamless interface for physical arm.    
