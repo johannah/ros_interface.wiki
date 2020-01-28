@@ -1,7 +1,7 @@
 
 Passes control commands from dm_control to the machine running ros for the jaco arm. Will also contain control safety checks for the arm. 
 
-()[https://github.com/johannah/ros_interface]  
+(https://github.com/johannah/ros_interface)  
 
 Docker for setting up ros for the Jaco arm: 
 [https://github.com/johannah/jaco_docker]  
