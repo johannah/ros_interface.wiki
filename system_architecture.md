@@ -7,7 +7,7 @@ Docker for setting up ros for the Jaco arm. We expect capilano to be the machine
 [jaco_rl](https://github.com/johannah/jaco_rl)   
 Example of rl algorithms for the jaco arm. Right now only implemented for mujoco arm, but goal is to have seamless interface for physical arm.    
 
-[jaco_arm](https://github.com/johannah/dm_control/tree/jaco_arm)      
+[dm_control](https://github.com/johannah/dm_control/tree/jaco_arm)      
 Our fork of dm_control for sending mujoco or physical arm commands for rl algorithms used in jaco_rl.   
  
 
